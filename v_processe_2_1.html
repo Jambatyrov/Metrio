@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Страница в процессе — Metrio.co</title>
+<style>
+@font-face{font-family:'Gilroy';src:url('https://fonts.cdnfonts.com/s/16583/Gilroy-ExtraBold.woff') format('woff');font-weight:800}
+@font-face{font-family:'Gilroy';src:url('https://fonts.cdnfonts.com/s/16583/Gilroy-Bold.woff') format('woff');font-weight:700}
+@font-face{font-family:'Gilroy';src:url('https://fonts.cdnfonts.com/s/16583/Gilroy-Regular.woff') format('woff');font-weight:400}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{
+  font-family:'Gilroy','Inter',sans-serif;
+  background:#0D0D0D;color:#F0F0EE;
+  min-height:100vh;-webkit-font-smoothing:antialiased;
+  overflow:hidden;
+}
+body::before{
+  content:'';position:fixed;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
+  background-size:54px 54px;
+  pointer-events:none;
+}
+.page{
+  min-height:100vh;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  padding:2rem;position:relative;text-align:center;
+}
+.bg-word{
+  position:fixed;font-size:clamp(160px,28vw,380px);font-weight:800;
+  color:rgba(255,255,255,.03);line-height:1;letter-spacing:-12px;
+  pointer-events:none;user-select:none;
+  top:50%;left:50%;transform:translate(-50%,-50%);
+  white-space:nowrap;
+}
+.logo-wrap{
+  display:flex;align-items:center;gap:10px;
+  text-decoration:none;margin-bottom:4rem;
+}
+.logo-wrap img{height:22px;width:auto;filter:brightness(10)}
+.logo-text{font-size:16px;font-weight:800;color:#F0F0EE;letter-spacing:-.3px}
+.logo-dot{display:inline-block;width:5px;height:5px;border-radius:50%;background:#4A90E2;vertical-align:super;margin:0 1px}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid rgba(255,255,255,.12);border-radius:4px;
+  padding:7px 16px;font-size:11px;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;
+  color:rgba(255,255,255,.4);margin-bottom:2rem;
+}
+.badge-dot{width:6px;height:6px;border-radius:50%;background:#fb923c;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.8)}}
+.title{
+  font-size:clamp(36px,6vw,80px);font-weight:800;
+  color:#F0F0EE;letter-spacing:-2.5px;line-height:1.05;margin-bottom:1.5rem;
+}
+.title em{font-style:normal;-webkit-text-stroke:1.5px #F0F0EE;color:transparent}
+.sub{
+  font-size:clamp(15px,1.8vw,18px);color:rgba(255,255,255,.4);
+  line-height:1.7;max-width:500px;margin-bottom:3rem;
+}
+.divider{width:40px;height:1px;background:rgba(255,255,255,.15);margin:0 auto 3rem}
+/* THE ONLY LINK ON THIS PAGE — goes to main.html */
+.btn-back{
+  display:inline-flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+  color:rgba(255,255,255,.6);
+  font-family:'Gilroy','Inter',sans-serif;font-size:13px;font-weight:600;
+  padding:12px 24px;border-radius:4px;text-decoration:none;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.btn-back:hover{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.2)}
+.btn-back svg{width:15px;height:15px}
+.br{position:fixed;width:28px;height:28px;border-color:rgba(255,255,255,.1);border-style:solid}
+.br-tl{top:1.5rem;left:1.5rem;border-width:1.5px 0 0 1.5px}
+.br-tr{top:1.5rem;right:1.5rem;border-width:1.5px 1.5px 0 0}
+.br-bl{bottom:1.5rem;left:1.5rem;border-width:0 0 1.5px 1.5px}
+.br-br{bottom:1.5rem;right:1.5rem;border-width:0 1.5px 1.5px 0}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.badge{animation:fadeUp .6s cubic-bezier(.22,1,.36,1) .1s both}
+.title{animation:fadeUp .6s cubic-bezier(.22,1,.36,1) .2s both}
+.sub{animation:fadeUp .6s cubic-bezier(.22,1,.36,1) .32s both}
+.divider{animation:fadeUp .6s cubic-bezier(.22,1,.36,1) .4s both}
+.btn-back{animation:fadeUp .6s cubic-bezier(.22,1,.36,1) .48s both}
+</style>
+</head>
+<body>
+<div class="bg-word">скоро</div>
+<div class="br br-tl"></div>
+<div class="br br-tr"></div>
+<div class="br br-bl"></div>
+<div class="br br-br"></div>
+
+<div class="page">
+  <a class="logo-wrap" href="main_3.html">
+    <img src="data:image/png;base64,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" alt="Metrio">
+    <span class="logo-text">Metrio<span class="logo-dot"></span>co</span>
+  </a>
+  <div class="badge"><div class="badge-dot"></div>В разработке</div>
+  <h1 class="title">Страница<br><em>в процессе</em></h1>
+  <p class="sub">Этот раздел временно недоступен.<br>Скоро здесь появится кое-что интересное.</p>
+  <div class="divider"></div>
+  <a class="btn-back" href="main_3.html">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <polyline points="19 12 5 12"/><polyline points="12 5 5 12 12 19"/>
+    </svg>
+    Вернуться на главную
+  </a>
+</div>
+</body>
+</html>
